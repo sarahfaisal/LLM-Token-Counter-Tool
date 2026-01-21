@@ -10,6 +10,6 @@ A simple command-line tool that calculates token counts for different Large Lang
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/token-counter.git
+git clone https://github.com/sarahfaisal/LLM-Token-Counter-Tool.git
 cd token-counter
 pip install -r requirements.txt
